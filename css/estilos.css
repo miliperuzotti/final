@@ -1,0 +1,199 @@
+/* =========================================================
+   Estilos propios del sitio
+   primero los estilos para celular y al final
+   las media queries para pantallas mas grandes.
+
+   Paleta:
+   Azul Reflex  #0208C2   Negro noche  #0A0A1F
+   Blanco hueso #F2F2F0   Verde neon   #00E03C
+   Lavanda      #B9BDF0   Plata        #C8CCD4
+   ========================================================= */
+
+
+/* ---------- 1. Base ---------- */
+
+body {
+  background-color: #F2F2F0;
+  color: #0A0A1F;
+  font-family: "Outfit", sans-serif;
+  font-size: 1.125rem;
+}
+
+/* Silkscreen solo para títulos cortos */
+h1,
+h2,
+h3 {
+  font-family: "Silkscreen", monospace;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+
+/* ---------- 2. Encabezado ---------- */
+
+.encabezado {
+  background-color: #0208C2;
+  border-bottom: 1px solid #0A0A1F;
+}
+
+
+/* ---------- 3. Secciones ---------- */
+
+.seccion {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  border-top: 1px solid #0A0A1F;
+}
+
+/* le quita el borde a la primera seccion xq ya lo tiene encabezado */
+.portada {
+  border-top: 0;
+}
+
+/* secciones con fondo azul */
+.seccion-azul {
+  background-color: #0208C2;
+  color: #FFFFFF;
+}
+
+/* texto pequeño con aspecto de codigo */
+.etiqueta {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #0208C2;
+}
+
+/*cuando esta en el fondo azul*/
+.seccion-azul .etiqueta {
+  color: #00E03C;
+}
+
+.video-portada {
+  border: 3px solid #FFFFFF;
+}
+
+/* franja decorativa final */
+.textura {
+  height: 120px;
+  border-top: 1px solid #0A0A1F;
+  background-image: url("../img/textura-grilla.png");
+  background-repeat: repeat;
+}
+
+
+/* ---------- 4. Botones ---------- */
+
+.btn-verde,
+.btn-blanco {
+  min-height: 48px;
+  padding: 0.6rem 1.5rem;
+  border: 2px solid #0A0A1F;
+  font-weight: 700;
+  color: #0A0A1F;
+}
+
+.btn-verde {
+  background-color: #00E03C;
+}
+
+.btn-blanco {
+  background-color: #FFFFFF;
+}
+
+.btn-verde:hover,
+.btn-blanco:hover {
+  background-color: #0A0A1F;
+  color: #F2F2F0;
+  border-color: #0A0A1F;
+}
+
+
+/* ---------- 5. Recorridos (Inicio) ---------- */
+/*cajas explorá*/
+.recorrido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  padding: 0.75rem 1rem;
+  border: 2px solid #0A0A1F;
+  background-color: #FFFFFF;
+  color: #0A0A1F;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.recorrido:hover {
+  background-color: #0208C2;
+  color: #FFFFFF;
+}
+
+
+/* ---------- 6. Pie de página ---------- */
+
+.pie {
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid #0A0A1F;
+  background-color: #0A0A1F;
+  color: #F2F2F0;
+}
+
+.pie a {
+  display: inline-block;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+  color: #F2F2F0;
+}
+
+.pie a:hover {
+  color: #00E03C;
+}
+
+.pie-marca {
+  font-family: "Silkscreen", monospace;
+  font-size: 1.25rem;
+}
+
+.pie-marca img {
+  margin-right: 0.5rem;
+}
+
+.pie-creditos {
+  margin-top: 2rem;
+  margin-bottom: 0;
+  font-size: 0.875rem;
+  color: #C8CCD4;
+}
+
+
+/* ---------- 7. Media queries ---------- */
+
+/*cambios para desktop*/
+
+@media (min-width: 992px) {
+  h1 {
+    font-size: 5rem;
+  }
+
+  h2 {
+    font-size: 2.25rem;
+  }
+
+  .seccion {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .recorrido {
+    min-height: 140px;
+    align-items: flex-end;
+  }
+}

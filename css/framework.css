@@ -1,0 +1,67 @@
+/* =========================================================
+   Ajustes al framework
+   ========================================================= */
+
+
+/* ---------- 1. Menú (navbar) sobre fondo azul ---------- */
+
+/* logo con la palabra "Reflex"*/
+.navbar-brand,
+.navbar-brand:hover,
+.navbar-brand:focus {
+  font-family: "Silkscreen", monospace;
+  font-size: 1.25rem;
+  color: #FFFFFF;
+}
+
+/*borde blanco logo y espacio*/
+.navbar-brand img {
+  border: 3px solid #FFFFFF;
+  margin-right: 0.5rem;
+}
+
+/* boton del menu en celular*/
+.navbar-toggler {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 3px solid #FFFFFF;
+  background-color: #FFFFFF;
+}
+
+/* paginas del menú */
+.nav-link {
+  color: #FFFFFF;
+  font-weight: 600;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: #00E03C;
+}
+
+/* pag actual y desplegable abierto q no se ponga negro */
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: #FFFFFF;
+}
+
+.nav-link.active {
+  text-decoration: underline;
+}
+
+
+/* ---------- 2. Menú desplegable (dropdown) ---------- */
+
+/*borde cuadrado desplegable*/
+.dropdown-menu {
+  border: 3px solid #B9BDF0;
+}
+
+/*espacio para el dedo*/
+.dropdown-item {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
