@@ -174,7 +174,29 @@ h2 {
 }
 
 
-/* ---------- 7. Media queries ---------- */
+/* ---------- 7. Formaciones ---------- */
+
+/*lista de datos de cada tarjeta*/
+.datos {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-top: 1px solid #0A0A1F;
+  border-bottom: 1px solid #0A0A1F;
+}
+
+/*bloque que se abre con "Ver detalles"*/
+.detalles {
+  margin-bottom: 1rem;
+}
+
+/*titulos chicos dentro de los detalles*/
+.detalles h3 {
+  font-size: 1.125rem;
+  margin-top: 1rem;
+}
+
+
+/* ---------- 8. Media queries ---------- */
 
 /*cambios para desktop*/
 

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formaciones · Reflex</title>
+
+  <!-- Bootstrap (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+  <!-- Tipografías de Google Fonts: Silkscreen (títulos) y Outfit (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS ajuste Bootstrap-->
+  <link rel="stylesheet" href="../css/framework.css">
+
+  <!-- CSS estilos propio -->
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO Y MENÚ ========== -->
+  <header class="encabezado">
+    <nav class="navbar navbar-expand-lg"> <!-- B -->
+      <div class="container"> <!-- B -->
+        <a class="navbar-brand" href="../index.html"> <!-- B -->
+          <img class="rounded-circle" src="../img/logo-reflex.jpg" alt="" width="56" height="56"> <!-- B -->
+          Reflex
+        </a>
+
+        <button class="navbar-toggler rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"> <!-- B y jsB -->
+          <span class="navbar-toggler-icon"></span> <!-- B -->
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu"> <!-- B -->
+          <ul class="navbar-nav ms-auto"> <!-- B -->
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../index.html">Inicio</a> <!-- B -->
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link active" aria-current="page" href="index.html">Formaciones</a> <!-- B -->
+            </li>
+            <li class="nav-item dropdown"> <!-- B -->
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Animation</a> <!-- B -->
+              <ul class="dropdown-menu rounded-0"> <!-- B -->
+                <li><a class="dropdown-item" href="../que-es-el-animation/index.html">Qué es el Animation</a></li> <!-- B -->
+                <li><a class="dropdown-item" href="../eventos/index.html">Eventos</a></li> <!-- B -->
+              </ul>
+            </li>
+            <li class="nav-item dropdown"> <!-- B -->
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nuestra historia</a> <!-- B -->
+              <ul class="dropdown-menu rounded-0"> <!-- B -->
+                <li><a class="dropdown-item" href="../quienes-somos/index.html">Quiénes somos</a></li> <!-- B -->
+                <li><a class="dropdown-item" href="../contenido/index.html">Contenido</a></li> <!-- B -->
+              </ul>
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../juego/index.html">Juego</a> <!-- B -->
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../contacto/index.html">Contacto</a> <!-- B -->
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== CONTENIDO PRINCIPAL ========== -->
+  <main>
+
+    <!-- Portada: título, presentación y accesos a cada formación -->
+    <section class="seccion seccion-azul portada">
+      <div class="container"> <!-- B -->
+        <p class="etiqueta">formaciones · inscripciones abiertas</p>
+        <h1>Formaciones</h1>
+        <!-- PENDIENTE: confirmar el texto con Felipe -->
+        <p>Dos propuestas para bailar Animation y Danzas Ilusorias en CABA: una para quienes ya bailan y otra abierta a todos los niveles.</p>
+        <div class="d-grid gap-3 d-md-flex"> <!-- B -->
+          <a class="btn rounded-0 btn-blanco" href="#raw">Reflex.RAW ↓</a> <!-- B y propio -->
+          <a class="btn rounded-0 btn-blanco" href="#anual">Formación Anual ↓</a> <!-- B y propio -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarjetas de las dos formaciones -->
+    <section class="seccion-azul">
+      <div class="container"> <!-- B -->
+
+        <!-- Tarjeta 1: Reflex.RAW (imagen a la izquierda) -->
+        <article class="card rounded-0 mb-4" id="raw"> <!-- B -->
+          <div class="row g-0"> <!-- B -->
+            <div class="col-12 col-md-5"> <!-- B -->
+              <img class="w-100" src="../img/formaciones/flyer-reflex-raw.jpg" alt="Flyer de Reflex.RAW: tres esferas sobre fondo azul" width="438" height="585"> <!-- B -->
+            </div>
+            <div class="col-12 col-md-7"> <!-- B -->
+              <div class="card-body"> <!-- B -->
+                <p class="etiqueta">nivel: ya_bailás</p>
+                <h2 class="card-title">Reflex.RAW</h2> <!-- B -->
+                <!-- PENDIENTE: confirmar textos y datos con Felipe -->
+                <p class="card-text">Entrenamiento para personas que ya bailan.</p> <!-- B -->
+                <ul class="list-unstyled datos"> <!-- B y propio -->
+                  <li><strong>Día y horario:</strong> martes 18.30 hs</li>
+                  <li><strong>Sede:</strong> Villa Crespo, CABA</li>
+                  <li><strong>Duración:</strong> Abril a Noviembre</li>
+                </ul>
+                <!-- Bloque que se abre con "Ver detalles" -->
+                <div class="collapse detalles" id="detalles-raw"> <!-- B y propio -->
+                  <h3>Qué vas a entrenar</h3>
+                  <p>A confirmar.</p>
+                  <h3>Para quién es</h3>
+                  <p>Para quienes ya bailan y quieren seguir entrenando.</p>
+                </div>
+                <div class="d-grid gap-3 d-md-flex"> <!-- B -->
+                  <button class="btn rounded-0 btn-blanco" type="button" data-bs-toggle="collapse" data-bs-target="#detalles-raw" aria-expanded="false" aria-controls="detalles-raw">Ver detalles</button> <!-- B y propio -->
+                  <a class="btn rounded-0 btn-verde" href="#inscripcion">Inscribirme</a> <!-- B y propio -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: Formación Anual (en escritorio la imagen pasa a la derecha) -->
+        <article class="card rounded-0" id="anual"> <!-- B -->
+          <div class="row g-0"> <!-- B -->
+            <div class="col-12 col-md-5 order-md-2"> <!-- B -->
+              <img class="w-100" src="../img/formaciones/flyer-formacion-anual.jpg" alt="Flyer de la Formación Anual: esferas verde, negra y azul sobre fondo claro" width="438" height="583"> <!-- B -->
+            </div>
+            <div class="col-12 col-md-7"> <!-- B -->
+              <div class="card-body"> <!-- B -->
+                <p class="etiqueta">nivel_abierto</p>
+                <h2 class="card-title">Formación Anual</h2> <!-- B -->
+                <!-- PENDIENTE: confirmar textos y datos con Felipe -->
+                <p class="card-text">Formación de abril a noviembre con tres ejes: Groove, Ilusiones y Animation.</p> <!-- B -->
+                <ul class="list-unstyled datos"> <!-- B y propio -->
+                  <li><strong>Día y horario:</strong> viernes 18.30 hs</li>
+                  <li><strong>Sede:</strong> Belgrano, CABA</li>
+                  <li><strong>Duración:</strong> Abril a Noviembre</li>
+                </ul>
+                <!-- Bloque que se abre con "Ver detalles" -->
+                <div class="collapse detalles" id="detalles-anual"> <!-- B y propio -->
+                  <h3>Qué vas a entrenar</h3>
+                  <p>Groove, Ilusiones y Animation.</p>
+                  <h3>Para quién es</h3>
+                  <p>Para todos los niveles, también para quienes nunca bailaron.</p>
+                </div>
+                <div class="d-grid gap-3 d-md-flex"> <!-- B -->
+                  <button class="btn rounded-0 btn-blanco" type="button" data-bs-toggle="collapse" data-bs-target="#detalles-anual" aria-expanded="false" aria-controls="detalles-anual">Ver detalles</button> <!-- B y propio -->
+                  <a class="btn rounded-0 btn-verde" href="#inscripcion">Inscribirme</a> <!-- B y propio -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Formulario de inscripción
+         PENDIENTE (etapa de JavaScript): validación, envío con servicio externo y guardado en localStorage -->
+    <section class="seccion seccion-azul" id="inscripcion">
+      <div class="container"> <!-- B -->
+        <h2>Inscripción</h2>
+        <p>Completá tus datos y te escribimos para confirmar tu lugar. Los campos con * son obligatorios.</p>
+
+        <form id="form-inscripcion">
+          <div class="row g-3"> <!-- B -->
+
+            <div class="col-12 col-md-6"> <!-- B -->
+              <label class="form-label" for="nombre">Nombre y apellido *</label> <!-- B -->
+              <input class="form-control rounded-0" type="text" id="nombre" name="nombre"> <!-- B -->
+            </div>
+
+            <div class="col-12 col-md-6"> <!-- B -->
+              <label class="form-label" for="email">Email *</label> <!-- B -->
+              <input class="form-control rounded-0" type="email" id="email" name="email"> <!-- B -->
+            </div>
+
+            <div class="col-12 col-md-6"> <!-- B -->
+              <label class="form-label" for="telefono">Teléfono</label> <!-- B -->
+              <input class="form-control rounded-0" type="tel" id="telefono" name="telefono"> <!-- B -->
+            </div>
+
+            <div class="col-12 col-md-6"> <!-- B -->
+              <label class="form-label" for="formacion">Formación *</label> <!-- B -->
+              <select class="form-select rounded-0" id="formacion" name="formacion"> <!-- B -->
+                <option value="">Elegí una formación</option>
+                <option value="Reflex.RAW">Reflex.RAW</option>
+                <option value="Formación Anual">Formación Anual</option>
+              </select>
+            </div>
+
+            <div class="col-12"> <!-- B -->
+              <fieldset>
+                <legend class="form-label">Experiencia *</legend> <!-- B -->
+                <div class="form-check"> <!-- B -->
+                  <input class="form-check-input" type="radio" id="exp-nunca" name="experiencia" value="Nunca bailé"> <!-- B -->
+                  <label class="form-check-label" for="exp-nunca">Nunca bailé</label> <!-- B -->
+                </div>
+                <div class="form-check"> <!-- B -->
+                  <input class="form-check-input" type="radio" id="exp-otros" name="experiencia" value="Bailo otros estilos"> <!-- B -->
+                  <label class="form-check-label" for="exp-otros">Bailo otros estilos</label> <!-- B -->
+                </div>
+                <div class="form-check"> <!-- B -->
+                  <input class="form-check-input" type="radio" id="exp-animation" name="experiencia" value="Ya bailo Animation"> <!-- B -->
+                  <label class="form-check-label" for="exp-animation">Ya bailo Animation</label> <!-- B -->
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="col-12"> <!-- B -->
+              <label class="form-label" for="mensaje">Mensaje</label> <!-- B -->
+              <textarea class="form-control rounded-0" id="mensaje" name="mensaje" rows="4"></textarea> <!-- B -->
+            </div>
+
+            <div class="col-12 d-grid d-md-flex"> <!-- B -->
+              <button class="btn rounded-0 btn-verde" type="submit">Enviar inscripción</button> <!-- B y propio -->
+            </div>
+
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="pie">
+    <div class="container"> <!-- B -->
+      <div class="row g-4"> <!-- B -->
+        <div class="col-12 col-md-4"> <!-- B -->
+          <p class="pie-marca">
+            <img class="rounded-circle" src="../img/logo-reflex.jpg" alt="" width="40" height="40"> <!-- B -->
+            Reflex
+          </p>
+        </div>
+        <div class="col-12 col-md-4"> <!-- B -->
+          <address>
+            <ul class="list-unstyled"> <!-- B -->
+              <li><a href="../contacto/index.html">Contacto</a></li>
+              <li><a href="https://www.instagram.com/reflex.move/" target="_blank">Instagram ↗</a></li>
+              <li><a href="https://www.youtube.com/@Reflex_move" target="_blank">YouTube ↗</a></li>
+            </ul>
+          </address>
+        </div>
+        <div class="col-12 col-md-4"> <!-- B -->
+          <ul class="list-unstyled"> <!-- B -->
+            <li><a href="../creditos/index.html">Créditos</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-creditos">Sitio realizado por Milagros Peruzotti · Informática General 2026 · UNA</p>
+    </div>
+  </footer>
+
+  <!-- JS de Bootstrap: menú desplegable, botón del menú en celular y "Ver detalles" -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

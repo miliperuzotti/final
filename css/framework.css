@@ -65,3 +65,39 @@
   padding-top: 0.75rem;
   padding-bottom: 0.75rem;
 }
+
+/* ---------- 3. Tarjetas (card) ---------- */
+
+/*borde de las tarjetas de Formaciones*/
+.card {
+  border: 2px solid #0A0A1F;
+}
+
+
+/* ---------- 4. Formularios ---------- */
+
+/*textos de cada campo*/
+.form-label {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+/*campos de texto y lista: 48 px de alto para el dedo*/
+.form-control,
+.form-select {
+  min-height: 48px;
+  border: 2px solid #0A0A1F;
+}
+
+/*campo activo con borde verde*/
+.form-control:focus,
+.form-select:focus {
+  border-color: #00E03C;
+}
+
+/*opcion elegida en verde*/
+.form-check-input:checked {
+  background-color: #00E03C;
+  border-color: #0A0A1F;
+}
+
