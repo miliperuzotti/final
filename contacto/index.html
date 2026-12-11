@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto · Reflex</title>
+
+  <!-- Bootstrap (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+  <!-- Tipografías de Google Fonts: Silkscreen (títulos) y Outfit (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS ajuste Bootstrap-->
+  <link rel="stylesheet" href="../css/framework.css">
+
+  <!-- CSS estilos propio -->
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO Y MENÚ ========== -->
+  <header class="encabezado">
+    <nav class="navbar navbar-expand-lg"> <!-- B -->
+      <div class="container"> <!-- B -->
+        <a class="navbar-brand" href="../index.html"> <!-- B -->
+          <img class="rounded-circle" src="../img/logo-reflex.jpg" alt="" width="56" height="56"> <!-- B -->
+          Reflex
+        </a>
+
+        <button class="navbar-toggler rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"> <!-- B y jsB -->
+          <span class="navbar-toggler-icon"></span> <!-- B -->
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu"> <!-- B -->
+          <ul class="navbar-nav ms-auto"> <!-- B -->
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../index.html">Inicio</a> <!-- B -->
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../formaciones/index.html">Formaciones</a> <!-- B -->
+            </li>
+            <li class="nav-item dropdown"> <!-- B -->
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Animation</a> <!-- B -->
+              <ul class="dropdown-menu rounded-0"> <!-- B -->
+                <li><a class="dropdown-item" href="../que-es-el-animation/index.html">Qué es el Animation</a></li> <!-- B -->
+                <li><a class="dropdown-item" href="../eventos/index.html">Eventos</a></li> <!-- B -->
+              </ul>
+            </li>
+            <li class="nav-item dropdown"> <!-- B -->
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nuestra historia</a> <!-- B -->
+              <ul class="dropdown-menu rounded-0"> <!-- B -->
+                <li><a class="dropdown-item" href="../quienes-somos/index.html">Quiénes somos</a></li> <!-- B -->
+                <li><a class="dropdown-item" href="../contenido/index.html">Contenido</a></li> <!-- B -->
+              </ul>
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../juego/index.html">Juego</a> <!-- B -->
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link active" aria-current="page" href="index.html">Contacto</a> <!-- B -->
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== CONTENIDO PRINCIPAL ========== -->
+  <main>
+
+    <section class="seccion seccion-azul portada">
+      <div class="container"> <!-- B -->
+        <p class="etiqueta">contacto · escribinos</p>
+        <h1>Contacto</h1>
+
+        <div class="row g-4"> <!-- B -->
+
+          <!-- Columna 1: texto y redes -->
+          <div class="col-12 col-lg-5"> <!-- B -->
+            <p>¿Tenés otra consulta? Escribinos y te respondemos. Los campos con * son obligatorios.</p>
+            <p><strong>También estamos en:</strong></p>
+            <div class="d-grid gap-3 d-md-flex"> <!-- B -->
+              <a class="btn rounded-0 btn-blanco" href="https://www.instagram.com/reflex.move/" target="_blank">Instagram ↗</a> <!-- B y propio -->
+              <a class="btn rounded-0 btn-blanco" href="https://www.youtube.com/@Reflex_move" target="_blank">YouTube ↗</a> <!-- B y propio -->
+            </div>
+          </div>
+
+          <!-- Columna 2: formulario. Se valida y se envía con js/contacto.js -->
+          <div class="col-12 col-lg-7"> <!-- B -->
+
+            <!-- novalidate: desactiva la validación del navegador porque validamos con JavaScript -->
+            <form id="form-contacto" novalidate>
+              <div class="row g-3"> <!-- B -->
+
+                <div class="col-12 col-md-6"> <!-- B -->
+                  <label class="form-label" for="nombre">Nombre *</label> <!-- B -->
+                  <input class="form-control rounded-0" type="text" id="nombre" name="nombre"> <!-- B -->
+                  <p class="error d-none" id="error-nombre"></p> <!-- B y propio -->
+                </div>
+
+                <div class="col-12 col-md-6"> <!-- B -->
+                  <label class="form-label" for="email">Email *</label> <!-- B -->
+                  <input class="form-control rounded-0" type="email" id="email" name="email"> <!-- B -->
+                  <p class="error d-none" id="error-email"></p> <!-- B y propio -->
+                </div>
+
+                <div class="col-12"> <!-- B -->
+                  <label class="form-label" for="asunto">Asunto *</label> <!-- B -->
+                  <select class="form-select rounded-0" id="asunto" name="asunto"> <!-- B -->
+                    <option value="">Elegí un asunto</option>
+                    <option value="Eventos">Eventos</option>
+                    <option value="Formaciones">Formaciones</option>
+                    <option value="Prensa o colaboraciones">Prensa o colaboraciones</option>
+                    <option value="Otro">Otro</option>
+                  </select>
+                  <p class="error d-none" id="error-asunto"></p> <!-- B y propio -->
+                </div>
+
+                <div class="col-12"> <!-- B -->
+                  <label class="form-label" for="mensaje">Mensaje *</label> <!-- B -->
+                  <textarea class="form-control rounded-0" id="mensaje" name="mensaje" rows="5"></textarea> <!-- B -->
+                  <p class="error d-none" id="error-mensaje"></p> <!-- B y propio -->
+                </div>
+
+                <div class="col-12 d-grid d-md-flex"> <!-- B -->
+                  <button class="btn rounded-0 btn-verde" type="submit" id="boton-enviar">Enviar mensaje</button> <!-- B y propio -->
+                </div>
+
+                <!-- Mensaje que aparece al enviar: verde si salió bien, rojo si hubo un error -->
+                <div class="col-12"> <!-- B -->
+                  <p class="aviso d-none" id="aviso-envio"></p> <!-- B y propio -->
+                </div>
+
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="pie">
+    <div class="container"> <!-- B -->
+      <div class="row g-4"> <!-- B -->
+        <div class="col-12 col-md-4"> <!-- B -->
+          <p class="pie-marca">
+            <img class="rounded-circle" src="../img/logo-reflex.jpg" alt="" width="40" height="40"> <!-- B -->
+            Reflex
+          </p>
+        </div>
+        <div class="col-12 col-md-4"> <!-- B -->
+          <address>
+            <ul class="list-unstyled"> <!-- B -->
+              <li><a href="../contacto/index.html">Contacto</a></li>
+              <li><a href="https://www.instagram.com/reflex.move/" target="_blank">Instagram ↗</a></li>
+              <li><a href="https://www.youtube.com/@Reflex_move" target="_blank">YouTube ↗</a></li>
+            </ul>
+          </address>
+        </div>
+        <div class="col-12 col-md-4"> <!-- B -->
+          <ul class="list-unstyled"> <!-- B -->
+            <li><a href="../creditos/index.html">Créditos</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-creditos">Sitio realizado por Milagros Peruzotti · Informática General 2026 · UNA</p>
+    </div>
+  </footer>
+
+  <!-- JS de Bootstrap: menú desplegable y botón del menú en celular -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+  <!-- JS propio: validación y envío del formulario de contacto -->
+  <script src="../js/contacto.js"></script>
+</body>
+</html>
