@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido · Reflex</title>
+
+  <!-- Bootstrap (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+  <!-- VenoBox (CSS): librería para ver fotos y videos en pantalla completa -->
+  <link href="https://cdn.jsdelivr.net/npm/venobox@2.2.1/dist/venobox.min.css" rel="stylesheet" integrity="sha384-eCpsew/QqOVInGlbi3Dz5AXKwO+e2baM4NQceAYtsx4silTxmSiiC+MAMHV+Z7rK" crossorigin="anonymous">
+
+  <!-- Tipografías de Google Fonts: Silkscreen (títulos) y Outfit (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS ajuste Bootstrap-->
+  <link rel="stylesheet" href="../css/framework.css">
+
+  <!-- CSS estilos propio -->
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO Y MENÚ ========== -->
+  <header class="encabezado">
+    <nav class="navbar navbar-expand-lg"> <!-- B -->
+      <div class="container"> <!-- B -->
+        <a class="navbar-brand" href="../index.html"> <!-- B -->
+          <img class="rounded-circle" src="../img/logo-reflex.jpg" alt="" width="56" height="56"> <!-- B -->
+          Reflex
+        </a>
+
+        <button class="navbar-toggler rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"> <!-- B y jsB -->
+          <span class="navbar-toggler-icon"></span> <!-- B -->
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu"> <!-- B -->
+          <ul class="navbar-nav ms-auto"> <!-- B -->
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../index.html">Inicio</a> <!-- B -->
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../formaciones/index.html">Formaciones</a> <!-- B -->
+            </li>
+            <li class="nav-item dropdown"> <!-- B -->
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Animation</a> <!-- B -->
+              <ul class="dropdown-menu rounded-0"> <!-- B -->
+                <li><a class="dropdown-item" href="../que-es-el-animation/index.html">Qué es el Animation</a></li> <!-- B -->
+                <li><a class="dropdown-item" href="../eventos/index.html">Eventos</a></li> <!-- B -->
+              </ul>
+            </li>
+            <li class="nav-item dropdown"> <!-- B -->
+              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nuestra historia</a> <!-- B -->
+              <ul class="dropdown-menu rounded-0"> <!-- B -->
+                <li><a class="dropdown-item" href="../quienes-somos/index.html">Quiénes somos</a></li> <!-- B -->
+                <li><a class="dropdown-item" aria-current="page" href="contenido.html">Contenido</a></li> <!-- B -->
+              </ul>
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../juego/index.html">Juego</a> <!-- B -->
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../contacto/index.html">Contacto</a> <!-- B -->
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== CONTENIDO PRINCIPAL ========== -->
+  <main>
+
+    <!-- Portada -->
+    <section class="seccion seccion-azul portada">
+      <div class="container"> <!-- B -->
+        <p class="etiqueta">nuestra historia · contenido</p>
+        <h1>Contenido</h1>
+        <p>Fotos y videos de Reflex. Tocá cualquier pieza para verla en pantalla completa, o +info para leer de qué se trata.</p>
+      </div>
+    </section>
+
+    <!-- Galería: filtros (js/contenido.js) + piezas que se amplían con VenoBox -->
+    <section class="seccion">
+      <div class="container"> <!-- B -->
+
+        <!-- Filtros: muestran todas las piezas, solo fotos o solo videos -->
+        <div class="d-flex flex-wrap gap-3 mb-4"> <!-- B -->
+          <button class="btn rounded-0 btn-blanco filtro-activo" type="button" id="filtro-todo">Todo</button> <!-- B y propio -->
+          <button class="btn rounded-0 btn-blanco" type="button" id="filtro-foto">Fotos</button> <!-- B y propio -->
+          <button class="btn rounded-0 btn-blanco" type="button" id="filtro-video">Videos</button> <!-- B y propio -->
+        </div>
+
+        <!-- Cada pieza: la clase "foto" o "video" la usan los filtros.
+             title = título que muestra VenoBox en pantalla completa (corto, en una línea).
+             El texto largo va en el bloque de +info. -->
+        <div class="row g-3"> <!-- B -->
+
+          <!-- Pieza 1 · foto -->
+          <div class="col-6 col-lg-3 pieza foto"> <!-- B y propio -->
+            <article class="card rounded-0 h-100"> <!-- B -->
+              <a class="venobox" href="../img/carrusel/animation-tesoro.jpg" data-gall="contenido" title="Formaciones asincrónicas en Tesoro">
+                <img class="w-100 h-auto" src="../img/carrusel/miniaturas/animation-tesoro.jpg" alt="Flyer azul de las formaciones asincrónicas de Animation en Tesoro" width="480" height="480"> <!-- B -->
+              </a>
+              <div class="card-body"> <!-- B -->
+                <p class="etiqueta">foto</p>
+                <!-- PENDIENTE: confirmar el título -->
+                <h3 class="card-title">Formaciones asincrónicas en Tesoro</h3> <!-- B -->
+                <button class="btn rounded-0 btn-blanco w-100" type="button" data-bs-toggle="collapse" data-bs-target="#info-1" aria-expanded="false" aria-controls="info-1">+info</button> <!-- B y propio -->
+                <div class="collapse" id="info-1"> <!-- B -->
+                  <!-- PENDIENTE: texto de esta pieza -->
+                  <p class="texto-pieza">Texto pendiente.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pieza 2 · foto -->
+          <div class="col-6 col-lg-3 pieza foto"> <!-- B y propio -->
+            <article class="card rounded-0 h-100"> <!-- B -->
+              <a class="venobox" href="../img/carrusel/premio-compe-custom-remera.jpg" data-gall="contenido" title="Premio de la competencia">
+                <img class="w-100 h-auto" src="../img/carrusel/miniaturas/premio-compe-custom-remera.jpg" alt="Remera azul personalizada, premio de la competencia" width="480" height="480"> <!-- B -->
+              </a>
+              <div class="card-body"> <!-- B -->
+                <p class="etiqueta">foto</p>
+                <!-- PENDIENTE: confirmar el título -->
+                <h3 class="card-title">Premio de la competencia</h3> <!-- B -->
+                <button class="btn rounded-0 btn-blanco w-100" type="button" data-bs-toggle="collapse" data-bs-target="#info-2" aria-expanded="false" aria-controls="info-2">+info</button> <!-- B y propio -->
+                <div class="collapse" id="info-2"> <!-- B -->
+                  <!-- PENDIENTE: texto de esta pieza -->
+                  <p class="texto-pieza">Texto pendiente.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pieza 3 · video (PENDIENTE: cambiar el href por el link de YouTube) -->
+          <div class="col-6 col-lg-3 pieza video"> <!-- B y propio -->
+            <article class="card rounded-0 h-100"> <!-- B -->
+              <a class="venobox" href="../videos/final-ultima-compe.mp4" data-vbtype="video" data-gall="contenido" title="Final de la última competencia">
+                <img class="w-100 h-auto" src="../img/carrusel/miniaturas/final-ultima-compe.jpg" alt="Bailarín en la final de la competencia, rodeado de público" width="480" height="480"> <!-- B -->
+              </a>
+              <div class="card-body"> <!-- B -->
+                <p class="etiqueta">video ▶</p>
+                <!-- PENDIENTE: confirmar el título -->
+                <h3 class="card-title">Final de la última competencia</h3> <!-- B -->
+                <button class="btn rounded-0 btn-blanco w-100" type="button" data-bs-toggle="collapse" data-bs-target="#info-3" aria-expanded="false" aria-controls="info-3">+info</button> <!-- B y propio -->
+                <div class="collapse" id="info-3"> <!-- B -->
+                  <!-- PENDIENTE: texto de esta pieza -->
+                  <p class="texto-pieza">Texto pendiente.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pieza 4 · video -->
+          <div class="col-6 col-lg-3 pieza video"> <!-- B y propio -->
+            <article class="card rounded-0 h-100"> <!-- B -->
+              <a class="venobox" href="../videos/formacion-anual.mp4" data-vbtype="video" data-gall="contenido" title="Formación Anual">
+                <img class="w-100 h-auto" src="../img/carrusel/miniaturas/formacion-anual.jpg" alt="Bailarín de espaldas con campera azul y blanca" width="480" height="480"> <!-- B -->
+              </a>
+              <div class="card-body"> <!-- B -->
+                <p class="etiqueta">video ▶</p>
+                <!-- PENDIENTE: confirmar el título -->
+                <h3 class="card-title">Formación Anual</h3> <!-- B -->
+                <button class="btn rounded-0 btn-blanco w-100" type="button" data-bs-toggle="collapse" data-bs-target="#info-4" aria-expanded="false" aria-controls="info-4">+info</button> <!-- B y propio -->
+                <div class="collapse" id="info-4"> <!-- B -->
+                  <!-- PENDIENTE: texto de esta pieza -->
+                  <p class="texto-pieza">Texto pendiente.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pieza 5 · video -->
+          <div class="col-6 col-lg-3 pieza video"> <!-- B y propio -->
+            <article class="card rounded-0 h-100"> <!-- B -->
+              <a class="venobox" href="../videos/gliding-en-lugares.mp4" data-vbtype="video" data-gall="contenido" title="Gliding en lugares">
+                <img class="w-100 h-auto" src="../img/carrusel/miniaturas/gliding-en-lugares.jpg" alt="Piernas de un bailarín haciendo gliding en una escalera" width="480" height="480"> <!-- B -->
+              </a>
+              <div class="card-body"> <!-- B -->
+                <p class="etiqueta">video ▶</p>
+                <!-- PENDIENTE: confirmar el título -->
+                <h3 class="card-title">Gliding en lugares</h3> <!-- B -->
+                <button class="btn rounded-0 btn-blanco w-100" type="button" data-bs-toggle="collapse" data-bs-target="#info-5" aria-expanded="false" aria-controls="info-5">+info</button> <!-- B y propio -->
+                <div class="collapse" id="info-5"> <!-- B -->
+                  <!-- PENDIENTE: texto de esta pieza -->
+                  <p class="texto-pieza">Texto pendiente.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pieza 6 · video -->
+          <div class="col-6 col-lg-3 pieza video"> <!-- B y propio -->
+            <article class="card rounded-0 h-100"> <!-- B -->
+              <a class="venobox" href="../videos/slow-en-lugares-1.mp4" data-vbtype="video" data-gall="contenido" title="Slow en lugares · parte 1">
+                <img class="w-100 h-auto" src="../img/carrusel/miniaturas/slow-en-lugares-1.jpg" alt="Bailarín con gorro bailando en una avenida" width="480" height="480"> <!-- B -->
+              </a>
+              <div class="card-body"> <!-- B -->
+                <p class="etiqueta">video ▶</p>
+                <!-- PENDIENTE: confirmar el título -->
+                <h3 class="card-title">Slow en lugares · parte 1</h3> <!-- B -->
+                <button class="btn rounded-0 btn-blanco w-100" type="button" data-bs-toggle="collapse" data-bs-target="#info-6" aria-expanded="false" aria-controls="info-6">+info</button> <!-- B y propio -->
+                <div class="collapse" id="info-6"> <!-- B -->
+                  <!-- PENDIENTE: texto de esta pieza -->
+                  <p class="texto-pieza">Texto pendiente.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pieza 7 · video -->
+          <div class="col-6 col-lg-3 pieza video"> <!-- B y propio -->
+            <article class="card rounded-0 h-100"> <!-- B -->
+              <a class="venobox" href="../videos/slow-en-lugares-2.mp4" data-vbtype="video" data-gall="contenido" title="Slow en lugares · parte 2">
+                <img class="w-100 h-auto" src="../img/carrusel/miniaturas/slow-en-lugares-2.jpg" alt="Andén de tren con gente esperando" width="480" height="480"> <!-- B -->
+              </a>
+              <div class="card-body"> <!-- B -->
+                <p class="etiqueta">video ▶</p>
+                <!-- PENDIENTE: confirmar el título -->
+                <h3 class="card-title">Slow en lugares · parte 2</h3> <!-- B -->
+                <button class="btn rounded-0 btn-blanco w-100" type="button" data-bs-toggle="collapse" data-bs-target="#info-7" aria-expanded="false" aria-controls="info-7">+info</button> <!-- B y propio -->
+                <div class="collapse" id="info-7"> <!-- B -->
+                  <!-- PENDIENTE: texto de esta pieza -->
+                  <p class="texto-pieza">Texto pendiente.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="pie">
+    <div class="container"> <!-- B -->
+      <div class="row g-4"> <!-- B -->
+        <div class="col-12 col-md-4"> <!-- B -->
+          <p class="pie-marca">
+            <img class="rounded-circle" src="../img/logo-reflex.jpg" alt="" width="40" height="40"> <!-- B -->
+            Reflex
+          </p>
+        </div>
+        <div class="col-12 col-md-4"> <!-- B -->
+          <address>
+            <ul class="list-unstyled"> <!-- B -->
+              <li><a href="../contacto/index.html">Contacto</a></li>
+              <li><a href="https://www.instagram.com/reflex.move/" target="_blank">Instagram ↗</a></li>
+              <li><a href="https://www.youtube.com/@Reflex_move" target="_blank">YouTube ↗</a></li>
+            </ul>
+          </address>
+        </div>
+        <div class="col-12 col-md-4"> <!-- B -->
+          <ul class="list-unstyled"> <!-- B -->
+            <li><a href="../creditos/index.html">Créditos</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-creditos">Sitio realizado por Milagros Peruzotti · Informática General 2026 · UNA</p>
+    </div>
+  </footer>
+
+  <!-- JS de Bootstrap: menú desplegable y botón del menú en celular -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+  <!-- VenoBox (JS): librería de la vista en pantalla completa -->
+  <script src="https://cdn.jsdelivr.net/npm/venobox@2.2.1/dist/venobox.min.js" integrity="sha384-anmxDRO/uPhDd477oPm8ZG1yE78QJDaSjm6b6uzBZXxmLumRhfMmZVStR15qJBPU" crossorigin="anonymous"></script>
+
+  <!-- JS propio: VenoBox y filtros de la galería -->
+  <script src="../js/contenido.js"></script>
+</body>
+</html>

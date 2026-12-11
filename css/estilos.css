@@ -333,7 +333,26 @@ h2 {
   background-color: #FFFFFF;
 }
 
-/* ---------- 9. Media queries ---------- */
+/* ---------- 9. Contenido ---------- */
+
+/*filtro elegido (Todo / Fotos / Videos): se invierte*/
+.filtro-activo {
+  background-color: #0A0A1F;
+  color: #F2F2F0;
+}
+
+/*titulo de cada pieza: mas chico porque las tarjetas son angostas*/
+.pieza h3 {
+  font-size: 1rem;
+}
+
+/*texto que se abre con +info*/
+.texto-pieza {
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+
+/* ---------- 10. Media queries ---------- */
 
 /*cambios para desktop*/
 

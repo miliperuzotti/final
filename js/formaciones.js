@@ -229,9 +229,6 @@ async function enviarInscripcion(datos) {
   });
   const resultado = await respuesta.json();
 
-  // Para ver en la consola qué respondió FormSubmit DESPUES BORRARLO
-  console.log(resultado);
-
   // FormSubmit responde success con el texto "true" cuando el envío salió bien
   return respuesta.ok && resultado.success === "true";
 }

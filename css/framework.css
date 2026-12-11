@@ -101,3 +101,9 @@
   border-color: #0A0A1F;
 }
 
+/* ---------- 5. VenoBox (librería de la galería) ---------- */
+
+/*titulo de la pantalla completa: mas grande que los 12px que trae la libreria*/
+.vbox-title {
+  font-size: 1rem;
+}
