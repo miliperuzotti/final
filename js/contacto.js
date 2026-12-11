@@ -22,7 +22,7 @@ const botonEnviar = document.querySelector("#boton-enviar");
 const avisoEnvio = document.querySelector("#aviso-envio");
 
 // Mail que recibe las consultas (FormSubmit).
-const destino = "miliperuzotti@gmail.com";
+const destino = "fbd04573f231c0269b6509469e93f2b6";
 
 
 // ---------- 2. Expresiones regulares ----------

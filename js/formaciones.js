@@ -28,7 +28,7 @@ const cajaInscripciones = document.querySelector("#caja-inscripciones");
 const listaInscripciones = document.querySelector("#lista-inscripciones");
 
 // Mail que recibe las inscripciones (FormSubmit).
-const destino = "miliperuzotti@gmail.com";
+const destino = "fbd04573f231c0269b6509469e93f2b6";
 
 
 // ---------- 2. Expresiones regulares (Clase 22) ----------

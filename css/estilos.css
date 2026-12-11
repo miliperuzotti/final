@@ -184,6 +184,11 @@ h2 {
   border-bottom: 1px solid #0A0A1F;
 }
 
+/*links dentro de esas listas (Creditos): azul Reflex para que se lean bien sobre el fondo claro*/
+.datos a {
+  color: #0208C2;
+}
+
 /*bloque que se abre con "Ver detalles"*/
 .detalles {
   margin-bottom: 1rem;
