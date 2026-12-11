@@ -176,7 +176,7 @@ h2 {
 
 /* ---------- 7. Formaciones ---------- */
 
-/*lista de datos de cada tarjeta*/
+/*lista de datos de cada tarjeta (dia, sede, duracion)*/
 .datos {
   padding-top: 1rem;
   padding-bottom: 1rem;
@@ -193,6 +193,49 @@ h2 {
 .detalles h3 {
   font-size: 1.125rem;
   margin-top: 1rem;
+}
+
+/*etiqueta dentro de las tarjetas blancas: vuelve a azul*/
+.card .etiqueta {
+  color: #0208C2;
+}
+
+/*mensaje de error debajo de cada campo (blanco sobre rojo)*/
+.error {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  padding: 0.25rem 0.5rem;
+  background-color: #B00020;
+  color: #FFFFFF;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/*mensaje final al enviar el formulario*/
+.aviso {
+  margin-bottom: 0;
+  padding: 1rem;
+  border: 2px solid #0A0A1F;
+  font-weight: 700;
+}
+
+/*envio correcto*/
+.aviso-ok {
+  background-color: #00E03C;
+  color: #0A0A1F;
+}
+
+/*envio con error*/
+.aviso-error {
+  background-color: #B00020;
+  color: #FFFFFF;
+}
+
+/*caja con las inscripciones guardadas en el navegador*/
+.inscripciones {
+  margin-top: 2rem;
+  padding: 1rem;
+  border: 2px solid #FFFFFF;
 }
 
 
