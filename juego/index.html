@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego · Reflex</title>
+
+  <!-- Bootstrap (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+  <!-- Tipografías de Google Fonts: Silkscreen (títulos) y Outfit (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS ajuste Bootstrap-->
+  <link rel="stylesheet" href="../css/framework.css">
+
+  <!-- CSS estilos propio -->
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO Y MENÚ ========== -->
+  <header class="encabezado">
+    <nav class="navbar navbar-expand-lg"> <!-- B -->
+      <div class="container"> <!-- B -->
+        <a class="navbar-brand" href="../index.html"> <!-- B -->
+          <img class="rounded-circle" src="../img/logo-reflex.jpg" alt="" width="56" height="56"> <!-- B -->
+          Reflex
+        </a>
+
+        <button class="navbar-toggler rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"> <!-- B y jsB -->
+          <span class="navbar-toggler-icon"></span> <!-- B -->
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu"> <!-- B -->
+          <ul class="navbar-nav ms-auto"> <!-- B -->
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../index.html">Inicio</a> <!-- B -->
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../formaciones/index.html">Formaciones</a> <!-- B -->
+            </li>
+            <li class="nav-item dropdown"> <!-- B -->
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Animation</a> <!-- B -->
+              <ul class="dropdown-menu rounded-0"> <!-- B -->
+                <li><a class="dropdown-item" href="../que-es-el-animation/index.html">Qué es el Animation</a></li> <!-- B -->
+                <li><a class="dropdown-item" href="../eventos/index.html">Eventos</a></li> <!-- B -->
+              </ul>
+            </li>
+            <li class="nav-item dropdown"> <!-- B -->
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nuestra historia</a> <!-- B -->
+              <ul class="dropdown-menu rounded-0"> <!-- B -->
+                <li><a class="dropdown-item" href="../quienes-somos/index.html">Quiénes somos</a></li> <!-- B -->
+                <li><a class="dropdown-item" href="../contenido/index.html">Contenido</a></li> <!-- B -->
+              </ul>
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link active" aria-current="page" href="index.html">Juego</a> <!-- B -->
+            </li>
+            <li class="nav-item"> <!-- B -->
+              <a class="nav-link" href="../contacto/index.html">Contacto</a> <!-- B -->
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== CONTENIDO PRINCIPAL ========== -->
+  <main>
+
+    <!-- Portada: título y reglas del juego -->
+    <section class="seccion seccion-azul portada">
+      <div class="container"> <!-- B -->
+        <p class="etiqueta">juego · cifrado</p>
+        <h1>Juego</h1>
+        <p>Descifrá el mensaje: cada letra está escrita con un número, y siempre es el mismo número.</p>
+        <ol>
+          <li>Tocá una palabra de abajo y después el hueco donde creés que va.</li>
+          <li>Si acertás, la oración se revela en letras.</li>
+          <li>Si no, la palabra titila y vuelve a su lugar.</li>
+        </ol>
+        <p><strong>Objetivo:</strong> completar las 3 oraciones con la menor cantidad de errores.</p>
+      </div>
+    </section>
+
+    <!-- Partida: los textos, las palabras y el final se completan con js/juego.js -->
+    <section class="seccion">
+      <div class="container"> <!-- B -->
+
+        <div class="d-flex justify-content-between estado-juego"> <!-- B y propio -->
+          <p>Texto <span id="numero-texto">1</span> de 5</p>
+          <p>Errores: <span id="contador-errores">0</span></p>
+        </div>
+
+        <!-- Las 3 oraciones cifradas, cada una con su hueco al final -->
+        <div class="panel">
+          <p class="oracion">
+            <span class="texto-oracion"></span>
+            <button class="hueco" type="button">?</button>
+          </p>
+          <p class="oracion">
+            <span class="texto-oracion"></span>
+            <button class="hueco" type="button">?</button>
+          </p>
+          <p class="oracion">
+            <span class="texto-oracion"></span>
+            <button class="hueco" type="button">?</button>
+          </p>
+        </div>
+
+        <!-- Texto que guía al jugador (lo cambia el JS) -->
+        <p class="mensaje-juego" id="mensaje-juego"></p>
+
+        <!-- Pantalla final: aparece al completar las 3 oraciones -->
+        <div class="final d-none" id="caja-final"> <!-- B y propio -->
+          <h2>¡Mensaje descifrado!</h2>
+          <p id="resultado"></p>
+          <button class="btn rounded-0 btn-verde" type="button" id="boton-otra-vez">Jugar otra vez</button> <!-- B y propio -->
+        </div>
+
+        <!-- Las 3 palabras para completar los huecos -->
+        <h2>Palabras</h2>
+        <div class="row g-3"> <!-- B -->
+          <div class="col-12 col-md-4"> <!-- B -->
+            <button class="opcion" type="button"></button>
+          </div>
+          <div class="col-12 col-md-4"> <!-- B -->
+            <button class="opcion" type="button"></button>
+          </div>
+          <div class="col-12 col-md-4"> <!-- B -->
+            <button class="opcion" type="button"></button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="pie">
+    <div class="container"> <!-- B -->
+      <div class="row g-4"> <!-- B -->
+        <div class="col-12 col-md-4"> <!-- B -->
+          <p class="pie-marca">
+            <img class="rounded-circle" src="../img/logo-reflex.jpg" alt="" width="40" height="40"> <!-- B -->
+            Reflex
+          </p>
+        </div>
+        <div class="col-12 col-md-4"> <!-- B -->
+          <address>
+            <ul class="list-unstyled"> <!-- B -->
+              <li><a href="../contacto/index.html">Contacto</a></li>
+              <li><a href="https://www.instagram.com/reflex.move/" target="_blank">Instagram ↗</a></li>
+              <li><a href="https://www.youtube.com/@Reflex_move" target="_blank">YouTube ↗</a></li>
+            </ul>
+          </address>
+        </div>
+        <div class="col-12 col-md-4"> <!-- B -->
+          <ul class="list-unstyled"> <!-- B -->
+            <li><a href="../creditos/index.html">Créditos</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-creditos">Sitio realizado por Milagros Peruzotti · Informática General 2026 · UNA</p>
+    </div>
+  </footer>
+
+  <!-- JS de Bootstrap: menú desplegable y botón del menú en celular -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+  <!-- JS propio: el juego -->
+  <script src="../js/juego.js"></script>
+</body>
+</html>

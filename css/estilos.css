@@ -238,8 +238,97 @@ h2 {
   border: 2px solid #FFFFFF;
 }
 
+/* ---------- 8. Juego ---------- */
 
-/* ---------- 8. Media queries ---------- */
+/*fila con "Texto 1 de 5" y "Errores"*/
+.estado-juego {
+  font-weight: 700;
+}
+
+/*caja negra con las oraciones cifradas*/
+.panel {
+  padding: 1.5rem;
+  background-color: #0A0A1F;
+  color: #F2F2F0;
+}
+
+/*cada oracion escrita en numeros*/
+.oracion {
+  font-family: monospace;
+  font-size: 1rem;
+}
+
+/*oracion descifrada: pasa a letras y a verde*/
+.revelada {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.125rem;
+  color: #00E03C;
+}
+
+/*hueco al final de cada oracion*/
+.hueco {
+  min-width: 72px;
+  min-height: 48px;
+  border: 2px dashed #F2F2F0;
+  background-color: #0A0A1F;
+  color: #F2F2F0;
+  font-weight: 700;
+}
+
+.hueco:hover,
+.hueco:focus {
+  border-style: solid;
+  border-color: #00E03C;
+}
+
+/*texto que guia al jugador debajo de las oraciones*/
+.mensaje-juego {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+/*botones con las palabras cifradas*/
+.opcion {
+  width: 100%;
+  min-height: 56px;
+  padding: 0.5rem;
+  border: 2px solid #0A0A1F;
+  background-color: #FFFFFF;
+  color: #0A0A1F;
+  font-family: monospace;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/*palabra elegida: se invierte*/
+.opcion-elegida {
+  background-color: #0A0A1F;
+  color: #F2F2F0;
+}
+
+/*palabra ya usada en un acierto*/
+.opcion:disabled {
+  border-color: #C8CCD4;
+  background-color: #C8CCD4;
+  color: #4A4A60;
+}
+
+/*titileo del error (el JS pone y saca esta clase)*/
+.titila {
+  border-color: #B00020;
+  background-color: #B00020;
+  color: #FFFFFF;
+}
+
+/*caja que aparece al terminar*/
+.final {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border: 2px solid #0A0A1F;
+  background-color: #FFFFFF;
+}
+
+/* ---------- 9. Media queries ---------- */
 
 /*cambios para desktop*/
 
